@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: demo-backend
+  datasource:
+    url: ${DATABASE_URL:jdbc:postgresql://localhost:5432/task_db}
+    username: ${DATABASE_USERNAME:postgres}
+    password: ${DATABASE_PASSWORD:postgres}
+
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+  flyway:
+    enabled: true
+    locations: classpath:db/migration/postgresql
+    baseline-on-migrate: true
+
+logging:
+  pattern:
+    console: "%d{HH:mm:ss.SSS} [%thread] %-5level %logger{36} - %msg%n"
+  level:
+    root: ${ROOT_LOGGING_LEVEL:INFO}
+    com.example.demo: ${COM_EXAMPLE_DEMO_LOGGING_LEVEL:DEBUG}

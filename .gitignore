@@ -1,6 +1,53 @@
-.gradle
-**/build/
-!**/src/**/build/
+# OS files
+.DS_Store
+
+# Git
+.git
+
+# Gradle
+.gradle/
+
+# Build
+build/
+target/
+out/
+
+# IDEs
+.idea/
+*.iws
+*.ipr
+*.iml
+.project
+.vscode/
+
+# Compiled class file
+*.class
+
+# JDT-specific (Eclipse Java Development Tools)
+.classpath
+
+# Log file
+*.log
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+!.mvn/wrapper/maven-wrapper.jar
+!**/src/main/**/target/
+!**/src/test/**/target/
+
+### STS ###
+.apt_generated
+.factorypath
+.settings
+.springBeans
+.sts4-cache
 
 # Ignore Gradle GUI config
 gradle-app.setting
@@ -13,9 +60,3 @@ gradle-app.setting
 
 # Cache of project
 .gradletasknamecache
-
-# Eclipse Gradle plugin generated files
-# Eclipse Core
-.project
-# JDT-specific (Eclipse Java Development Tools)
-.classpath
